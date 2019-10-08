@@ -1,4 +1,6 @@
-### 1. Add jsonbox library in your project dependencies. If you are using Gradle, Scala or Kotlin [see their dependency script here](https://search.maven.org/artifact/io.jsonbox/jsonbox), for Clojure we have  [an exclusive guide here](https://github.com/leonardiwagner/jsonbox-java/wiki/Clojure-Usage).
+### 1. Add jsonbox library in your project dependencies.
+- If you are using Gradle, Scala or Kotlin [see their dependency script here](https://search.maven.org/artifact/io.jsonbox/jsonbox)
+- Clojure: we have  [an exclusive guide here](https://github.com/leonardiwagner/jsonbox-java/wiki/Clojure-Usage).
 
 Example using Maven, add jsonbox in your `pom.xml`:
 
