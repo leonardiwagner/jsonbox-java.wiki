@@ -79,3 +79,6 @@ String result = storage.delete(recordId);
 String recordId = "0000000000";
 String result = storage.deleteFiltering("age:<35");
 ```
+
+### 5. Parsing JSON
+These are basic examples, to use with a JSON parsing library [please check this guide](https://github.com/leonardiwagner/jsonbox-java/wiki/Usage-examples-with-JSON-parsing).
