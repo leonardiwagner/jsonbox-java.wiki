@@ -2,7 +2,7 @@ Although this project is written in Java, it was projected to be easily adopted 
 
 1. Set jsonbox library as a dependency in your project. If you are using Leiningen, this goes in your `project.clj` file:
 ```clojure
-[io.jsonbox/jsonbox "0.0.2"]
+[io.jsonbox/jsonbox "1.0.3"]
 ```
 
 2. Import jsonbox library in your code namespace:
