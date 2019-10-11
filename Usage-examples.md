@@ -8,7 +8,7 @@ Example using Maven, add jsonbox in your `pom.xml`:
 <dependency>
   <groupId>io.jsonbox</groupId>
   <artifactId>jsonbox</artifactId>
-  <version>0.0.2</version>
+  <version>1.0.3</version>
 </dependency>
 ```
 
